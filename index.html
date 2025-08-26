@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Task Manager</title>
+  <link rel="stylesheet" href="ganda.css" />
+</head>
+<body>
+  <h2>Interactive Task Manager</h2>
+
+  <div id="controls">
+    <input type="text" id="newTask" placeholder="New task..." />
+    <select id="priority">
+      <option value="Low">Low Priority</option>
+      <option value="Medium">Medium Priority</option>
+      <option value="High">High Priority</option>
+    </select>
+    <button id="addBtn">Add Task</button>
+    <br />
+    <input type="text" id="searchTask" placeholder="Search tasks..." />
+    <button id="clearBtn">Clear</button>
+  </div>
+
+  <div id="board">
+    <div class="column" id="todo">
+      <h3>To Do</h3>
+      <div class="task-list" id="todo-list"></div>
+    </div>
+    <div class="column" id="progress">
+      <h3>In Progress</h3>
+      <div class="task-list" id="progress-list"></div>
+    </div>
+    <div class="column" id="done">
+      <h3>Done</h3>
+      <div class="task-list" id="done-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
